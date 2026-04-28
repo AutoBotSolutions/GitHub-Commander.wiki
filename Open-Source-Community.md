@@ -1,12 +1,4 @@
-## Hook (0:00-0:45)
-**Visual:** Heartwarming montage of open source contributors collaborating across the globe, diverse developers working together
-**Narrator:** "Open source isn't just code. It's people. It's collaboration. It's the belief that together, we can build something better than any of us could alone. But open source development has its challenges - and GitHub Commander is here to solve them."
-
-**On-screen text:** "Open source. Better together."
-
----
-
-## The Open Source Challenge (0:45-2:00)
+## The Open Source Challenge:
 **Visual:** Animated depiction of common open source pain points
 - Contributors struggling with git commands
 - Maintainers overwhelmed by PR management
@@ -14,7 +6,7 @@
 - New contributors intimidated by technical barriers
 - Wiki updates requiring multiple tools
 
-**Narrator:** "Every day, thousands of potential contributors walk away from open source projects. Not because they don't care. Not because they lack skills. But because the barrier to entry is too high. Git commands that look like foreign languages. Workflows that require memorization. Tools that prioritize power users over newcomers."
+"Every day, thousands of potential contributors walk away from open source projects. Not because they don't care. Not because they lack skills. But because the barrier to entry is too high. Git commands that look like foreign languages. Workflows that require memorization. Tools that prioritize power users over newcomers."
 
 **Statistics:**
 - 90% of GitHub repos have <10 contributors
@@ -24,7 +16,7 @@
 
 ---
 
-## GitHub Commander for Open Source (2:00-4:00)
+## GitHub Commander for Open Source:
 **Visual:** Demo showing GitHub Commander's open source-friendly features
 **Narrator:** "GitHub Commander is designed specifically for open source workflows. We've taken the complexity out of contributing, so you can focus on what matters: building great software together."
 
@@ -45,7 +37,7 @@
 
 ---
 
-## Community Impact (4:00-5:30)
+## Community Impact:
 **Visual:** Success stories, contributor growth charts, community testimonials
 **Narrator:** "When we lower the barriers to contribution, amazing things happen. Projects grow faster. Documentation stays current. New voices join the conversation. Innovation accelerates."
 
@@ -63,7 +55,7 @@
 
 ---
 
-## Join the Open Source Movement (5:30-6:45)
+## Join the Open Source Movement:
 **Visual:** GitHub Commander's open source repo, contribution guidelines, community graphics
 **Narrator:** "GitHub Commander is itself open source. We practice what we preach. We believe the best tools are built by communities, not companies. And we want you to be part of our community."
 
@@ -80,7 +72,7 @@
 
 ---
 
-## The Open Source Future (6:45-7:30)
+## The Open Source Future:
 **Visual:** Vision of collaborative development, global contribution networks
 **Narrator:** "The future of software is open source. The future of open source is accessible tools. GitHub Commander is building that future - one contributor at a time."
 
@@ -95,7 +87,7 @@
 
 ---
 
-## Call to Action (7:30-8:00)
+## Call to Action:
 **Visual:** GitHub Commander logo with open source badges, community links
 **Narrator:** "Join the open source revolution. Download GitHub Commander. Star our repo. Make your first contribution. Help us build the tools that build the future."
 
