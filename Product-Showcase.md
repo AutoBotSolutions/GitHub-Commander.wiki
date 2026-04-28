@@ -59,7 +59,7 @@ Demo of visual git operations
 
 ---
 
-## Core Feature 3: GitHub Pages Deployment (5:00-6:30)
+## Core Feature 3: GitHub Pages Deployment:
 Demo of one-click Pages deployment
 "GitHub Pages is amazing, but deploying manually is tedious. GitHub Commander makes it one click. Select your folder, choose your branch, deploy. Done."
 
