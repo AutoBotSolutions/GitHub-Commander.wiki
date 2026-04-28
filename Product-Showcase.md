@@ -82,7 +82,7 @@ Demo of one-click Pages deployment
 
 ---
 
-## Core Feature 4: Wiki Management (6:30-7:45)
+## Core Feature 4: Wiki Management:
 Demo of wiki editing and upload
 "Documentation is critical, but updating wikis through GitHub's web interface is slow. GitHub Commander lets you edit wikis locally and upload with one click."
 
@@ -158,7 +158,7 @@ End-to-end workflow demo
 
 ---
 
-## Getting Started (11:00-11:30)
+## Getting Started:
 Installation steps, download link
 "Ready to transform your GitHub workflow? Installation is simple."
 
