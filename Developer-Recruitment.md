@@ -1,7 +1,3 @@
-Dramatic slow-motion of a developer staring at a terminal with error messages, then cut to them smiling while using GitHub Commander
-"You've been there. Staring at a cryptic git error message at 2 AM. Googling stack overflow for the tenth time today. Wondering why something so simple has to be so hard."
----
-
 ## The Developer Struggle:
 **Visual:** Quick cuts of common developer pain points
 - Typing long git commands
