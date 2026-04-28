@@ -1,13 +1,3 @@
-# YouTube Video Storyline: Open Source Community - GitHub Commander
-
-## Title: "Building in Public: How GitHub Commander is Revolutionizing Open Source Development"
-
-## Video Length: 7-8 minutes
-
-## Target Audience: Open source contributors, maintainers, community managers, developers
-
----
-
 ## Hook (0:00-0:45)
 **Visual:** Heartwarming montage of open source contributors collaborating across the globe, diverse developers working together
 **Narrator:** "Open source isn't just code. It's people. It's collaboration. It's the belief that together, we can build something better than any of us could alone. But open source development has its challenges - and GitHub Commander is here to solve them."
