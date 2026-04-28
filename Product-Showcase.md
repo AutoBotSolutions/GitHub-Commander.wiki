@@ -1,11 +1,6 @@
-Split screen - left side shows traditional GitHub workflow (multiple tabs, terminal, browser), right side shows GitHub Commander (single clean interface)
-"What if you could do everything you do on GitHub in one window? No switching between browser and terminal. No memorizing commands. No copy-pasting tokens. Just you, your code, and GitHub. Let me show you."
-
----
-
 ## Interface Overview
-**Visual:** Slow, cinematic tour of the GitHub Commander interface
-**Narrator:** "Welcome to GitHub Commander. This is the dual-pane browser - your local files on the left, your GitHub repository on the right. Everything you need is right here. No context switching. No mental overhead. Just pure productivity."
+Slow, cinematic tour of the GitHub Commander interface
+"Welcome to GitHub Commander. This is the dual-pane browser - your local files on the left, your GitHub repository on the right. Everything you need is right here. No context switching. No mental overhead. Just pure productivity."
 
 **Interface walkthrough:**
 - **Left pane:** Local file browser with tree view
@@ -102,8 +97,8 @@ Demo of wiki editing and upload
 ---
 
 ## Core Feature 5: Package Management:
-**Visual:** Demo of package folder upload
-**Narrator:** "Publishing packages should be as easy as writing code. GitHub Commander supports folder-based package uploads for npm, pip, cargo, and more."
+Demo of package folder upload
+"Publishing packages should be as easy as writing code. GitHub Commander supports folder-based package uploads for npm, pip, cargo, and more."
 
 **Demo sequence:**
 - Select package folder
