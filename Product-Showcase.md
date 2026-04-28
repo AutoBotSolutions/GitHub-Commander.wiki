@@ -1,8 +1,6 @@
 Split screen - left side shows traditional GitHub workflow (multiple tabs, terminal, browser), right side shows GitHub Commander (single clean interface)
 "What if you could do everything you do on GitHub in one window? No switching between browser and terminal. No memorizing commands. No copy-pasting tokens. Just you, your code, and GitHub. Let me show you."
 
-**"Your GitHub workflow. Simplified."
-
 ---
 
 ## Interface Overview
