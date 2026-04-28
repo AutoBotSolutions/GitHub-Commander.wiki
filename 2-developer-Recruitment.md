@@ -1,13 +1,3 @@
-# YouTube Video Storyline: Developer Recruitment - GitHub Commander
-
-## Title: "Stop Fighting Your Git: Why Top Developers Choose GitHub Commander"
-
-## Video Length: 7-8 minutes
-
-## Target Audience: Developers (junior to senior), open source contributors, tech students
-
----
-
 ## Hook (0:00-0:30)
 **Visual:** Dramatic slow-motion of a developer staring at a terminal with error messages, then cut to them smiling while using GitHub Commander
 **Narrator:** "You've been there. Staring at a cryptic git error message at 2 AM. Googling stack overflow for the tenth time today. Wondering why something so simple has to be so hard."
