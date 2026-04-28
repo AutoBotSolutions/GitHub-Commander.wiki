@@ -1,5 +1,5 @@
 ## The Open Source Challenge:
-**Visual:** Animated depiction of common open source pain points
+Animated depiction of common open source pain points
 - Contributors struggling with git commands
 - Maintainers overwhelmed by PR management
 - Documentation updates delayed by complex workflows
