@@ -5,7 +5,7 @@ Fast-paced montage of developers struggling with command-line interfaces, multip
 
 ---
 
-## Problem Statement (0:45-2:00)
+## Problem Statement:
 Showing complex git commands vs. simple drag-and-drop interface
 "Git was built for 2005. Today's developers need 2025 tools. The command line is powerful, but it's not intuitive. GitHub's web interface is beautiful, but it's slow. Developers are forced to juggle multiple tools, copy-paste tokens, and remember dozens of commands."
 
@@ -17,7 +17,7 @@ Showing complex git commands vs. simple drag-and-drop interface
 
 ---
 
-## Solution: GitHub Commander (2:00-4:00)
+## Solution: GitHub Commander:
 Clean demo of GitHub Commander's dual-pane interface, showing drag-and-drop file upload
 "Enter GitHub Commander - the first FTP-like desktop application for GitHub that brings the power of the command line to everyone. One interface. All your GitHub operations. Zero complexity."
 
@@ -33,7 +33,7 @@ Show a complete workflow - clone repo, edit files, commit, push, deploy to Pages
 
 ---
 
-## Market Opportunity (4:00-5:30)
+## Market Opportunity:
 Market size charts, growth projections, competitor landscape
 "The developer tools market is exploding. With 100M+ developers globally and growing 20% annually, the demand for better Git tools has never been higher. GitHub alone has 100M users, and they're all looking for better ways to work."
 
