@@ -1,10 +1,3 @@
-Fast-paced montage of developers struggling with command-line interfaces, multiple terminal windows, switching between browser and terminal
-"Every day, 100 million developers waste hours switching between GitHub's web interface and their terminal. They lose productivity. They make mistakes. They get frustrated. But what if there was a better way?"
-
-**On-screen text:** "100M+ developers × 2 hours/day = $50B market opportunity"
-
----
-
 ## Problem Statement:
 Showing complex git commands vs. simple drag-and-drop interface
 "Git was built for 2005. Today's developers need 2025 tools. The command line is powerful, but it's not intuitive. GitHub's web interface is beautiful, but it's slow. Developers are forced to juggle multiple tools, copy-paste tokens, and remember dozens of commands."
