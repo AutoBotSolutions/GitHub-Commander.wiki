@@ -1,12 +1,11 @@
-## Hook (0:00-0:30)
-**Visual:** Split screen - left side shows traditional GitHub workflow (multiple tabs, terminal, browser), right side shows GitHub Commander (single clean interface)
-**Narrator:** "What if you could do everything you do on GitHub in one window? No switching between browser and terminal. No memorizing commands. No copy-pasting tokens. Just you, your code, and GitHub. Let me show you."
+Split screen - left side shows traditional GitHub workflow (multiple tabs, terminal, browser), right side shows GitHub Commander (single clean interface)
+"What if you could do everything you do on GitHub in one window? No switching between browser and terminal. No memorizing commands. No copy-pasting tokens. Just you, your code, and GitHub. Let me show you."
 
-**On-screen text:** "Your GitHub workflow. Simplified."
+**"Your GitHub workflow. Simplified."
 
 ---
 
-## Interface Overview (0:30-2:00)
+## Interface Overview
 **Visual:** Slow, cinematic tour of the GitHub Commander interface
 **Narrator:** "Welcome to GitHub Commander. This is the dual-pane browser - your local files on the left, your GitHub repository on the right. Everything you need is right here. No context switching. No mental overhead. Just pure productivity."
 
@@ -21,9 +20,9 @@
 
 ---
 
-## Core Feature 1: File Operations (2:00-3:30)
-**Visual:** Live demo of drag-and-drop file upload
-**Narrator:** "Let's start with the basics. Uploading files to GitHub used to mean opening a terminal, typing commands, hoping for the best. With GitHub Commander, it's drag and drop. Like FTP, but for GitHub."
+## Core Feature 1: File Operations:
+Live demo of drag-and-drop file upload
+"Let's start with the basics. Uploading files to GitHub used to mean opening a terminal, typing commands, hoping for the best. With GitHub Commander, it's drag and drop. Like FTP, but for GitHub."
 
 **Demo sequence:**
 - Select local file
@@ -43,9 +42,9 @@
 
 ---
 
-## Core Feature 2: Git Operations (3:30-5:00)
-**Visual:** Demo of visual git operations
-**Narrator:** "Git operations don't have to be intimidating. GitHub Commander puts buttons where commands used to be. Clone, commit, push, pull - all with visual feedback."
+## Core Feature 2: Git Operations:
+Demo of visual git operations
+"Git operations don't have to be intimidating. GitHub Commander puts buttons where commands used to be. Clone, commit, push, pull - all with visual feedback."
 
 **Demo sequence:**
 - Clone a repository (one click)
@@ -63,8 +62,8 @@
 ---
 
 ## Core Feature 3: GitHub Pages Deployment (5:00-6:30)
-**Visual:** Demo of one-click Pages deployment
-**Narrator:** "GitHub Pages is amazing, but deploying manually is tedious. GitHub Commander makes it one click. Select your folder, choose your branch, deploy. Done."
+Demo of one-click Pages deployment
+"GitHub Pages is amazing, but deploying manually is tedious. GitHub Commander makes it one click. Select your folder, choose your branch, deploy. Done."
 
 **Demo sequence:**
 - Select local project folder
@@ -86,8 +85,8 @@
 ---
 
 ## Core Feature 4: Wiki Management (6:30-7:45)
-**Visual:** Demo of wiki editing and upload
-**Narrator:** "Documentation is critical, but updating wikis through GitHub's web interface is slow. GitHub Commander lets you edit wikis locally and upload with one click."
+Demo of wiki editing and upload
+"Documentation is critical, but updating wikis through GitHub's web interface is slow. GitHub Commander lets you edit wikis locally and upload with one click."
 
 **Demo sequence:**
 - Download existing wiki
@@ -104,7 +103,7 @@
 
 ---
 
-## Core Feature 5: Package Management (7:45-9:00)
+## Core Feature 5: Package Management:
 **Visual:** Demo of package folder upload
 **Narrator:** "Publishing packages should be as easy as writing code. GitHub Commander supports folder-based package uploads for npm, pip, cargo, and more."
 
@@ -125,9 +124,9 @@
 
 ---
 
-## Advanced Features (9:00-10:00)
-**Visual:** Quick montage of advanced features
-**Narrator:** "GitHub Commander also includes power-user features for when you need them."
+## Advanced Features:
+Quick montage of advanced features
+"GitHub Commander also includes power-user features for when you need them."
 
 **Advanced capabilities:**
 - **Release management:** Create releases with assets
@@ -141,9 +140,9 @@
 
 ---
 
-## Real-World Workflow (10:00-11:00)
-**Visual:** End-to-end workflow demo
-**Narrator:** "Let's put it all together. Here's a complete workflow in real-time."
+## Real-World Workflow:
+End-to-end workflow demo
+"Let's put it all together. Here's a complete workflow in real-time."
 
 **Complete workflow:**
 1. Clone repository
@@ -162,8 +161,8 @@
 ---
 
 ## Getting Started (11:00-11:30)
-**Visual:** Installation steps, download link
-**Narrator:** "Ready to transform your GitHub workflow? Installation is simple."
+Installation steps, download link
+"Ready to transform your GitHub workflow? Installation is simple."
 
 **Install steps:**
 1. Download from GitHub
@@ -177,8 +176,8 @@
 ---
 
 ## Call to Action (11:30-12:00)
-**Visual:** GitHub Commander logo, download button, community links
-**Narrator:** "Stop fighting your tools. Start building with GitHub Commander. Download it today and join thousands of developers who've upgraded their workflow."
+GitHub Commander logo, download button, community links
+"Stop fighting your tools. Start building with GitHub Commander. Download it today and join thousands of developers who've upgraded their workflow."
 
 **On-screen:**
 - Download link
