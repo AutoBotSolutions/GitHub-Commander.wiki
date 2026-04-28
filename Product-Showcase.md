@@ -1,13 +1,3 @@
-# YouTube Video Storyline: Product Showcase - GitHub Commander
-
-## Title: "10 Minutes That Will Change Your GitHub Workflow Forever"
-
-## Video Length: 10-12 minutes
-
-## Target Audience: Developers, DevOps engineers, technical managers, GitHub users
-
----
-
 ## Hook (0:00-0:30)
 **Visual:** Split screen - left side shows traditional GitHub workflow (multiple tabs, terminal, browser), right side shows GitHub Commander (single clean interface)
 **Narrator:** "What if you could do everything you do on GitHub in one window? No switching between browser and terminal. No memorizing commands. No copy-pasting tokens. Just you, your code, and GitHub. Let me show you."
