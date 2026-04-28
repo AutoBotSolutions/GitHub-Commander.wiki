@@ -1,13 +1,3 @@
-# YouTube Video Storyline: Investment Opportunity - GitHub Commander
-
-## Title: "The $50B Developer Tools Gap: Why GitHub Commander is the Next Unicorn"
-
-## Video Length: 8-10 minutes
-
-## Target Audience: Angel investors, VCs, tech investors
-
----
-
 ## Hook (0:00-0:45)
 **Visual:** Fast-paced montage of developers struggling with command-line interfaces, multiple terminal windows, switching between browser and terminal
 **Narrator:** "Every day, 100 million developers waste hours switching between GitHub's web interface and their terminal. They lose productivity. They make mistakes. They get frustrated. But what if there was a better way?"
