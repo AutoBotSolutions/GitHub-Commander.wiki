@@ -1,5 +1,5 @@
 ## Interface Overview
-Slow, cinematic tour of the GitHub Commander interface
+Tour of the GitHub Commander interface
 "Welcome to GitHub Commander. This is the dual-pane browser - your local files on the left, your GitHub repository on the right. Everything you need is right here. No context switching. No mental overhead. Just pure productivity."
 
 **Interface walkthrough:**
